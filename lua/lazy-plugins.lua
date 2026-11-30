@@ -48,8 +48,6 @@ require('lazy').setup({
 
   require 'plugins.neo-tree',
 
-  require 'plugins/peek', -- Markdown Previewer
-
   require 'plugins/sneak',
 
   require 'plugins/tabset',

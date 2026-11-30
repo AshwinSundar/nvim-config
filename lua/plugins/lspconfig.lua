@@ -80,7 +80,6 @@ return {
 
       local servers = {
         gopls = {},
-        jedi_language_server = {},
         lua_ls = {
           settings = {
             Lua = {
@@ -97,7 +96,6 @@ return {
       local ensure_installed = vim.tbl_keys(servers or {})
       vim.list_extend(ensure_installed, {
         'stylua', -- Used to format Lua code
-        'jedi-language-server',
       })
       require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
@@ -113,6 +111,14 @@ return {
           end,
         },
       }
+
+      vim.lsp.config('zuban', {
+        name = 'ZubanLS',
+        cmd = { 'zuban', 'server' }, -- or { 'zmypy' } if you really want the checker
+        root_markers = { 'pyproject.toml', '.git' },
+        filetypes = { 'python' },
+      })
+      vim.lsp.enable 'zuban'
     end,
   },
 }
