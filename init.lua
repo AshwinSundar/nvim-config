@@ -12,6 +12,17 @@ vim.filetype.add {
 -- Set to true if you have a Nerd Font installed and selected in the terminal
 vim.g.have_nerd_font = true
 
+-- Highlights every 10th line number
+vim.o.number = true
+vim.api.nvim_set_hl(0, 'LineNrTenth', { fg = '#e0af68', bold = true })
+
+function StatusCol()
+  local hl = vim.v.lnum % 10 == 0 and '%#LineNrTenth#' or ''
+  return '%s%=' .. hl .. '%l '
+end
+
+vim.o.statuscolumn = '%!v:lua.StatusCol()'
+
 -- [[ Setting options ]]
 require 'options'
 

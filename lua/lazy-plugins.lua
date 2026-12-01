@@ -50,6 +50,8 @@ require('lazy').setup({
 
   require 'plugins/sneak',
 
+  require 'plugins/snacks', -- QoL improvements
+
   require 'plugins/tabset',
 
   require 'plugins/telescope',
