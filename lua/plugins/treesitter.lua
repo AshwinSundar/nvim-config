@@ -13,6 +13,7 @@ return {
 
           -- STRUCTURAL TOKENS
           vim.fn.matchadd('PyDef', [[^\s*\zs\(async \)\?def \w\+]]) -- function defs
+          vim.fn.matchadd('PyClass', [[^\s*\zsclass \w\+]]) -- function defs
           vim.fn.matchadd('PyReturn', [[^\s*\zsreturn\>]]) -- return statement
           vim.fn.matchadd('PyYield', [[^\s*\zsyield\>]]) -- yield statement
           vim.fn.matchadd('PyRaise', [[^\s*\zsraise\>]]) -- raise exception
@@ -24,6 +25,7 @@ return {
 
         -- STRUCTURAL TOKENS
         hl(0, 'PyDef', { bg = '#00ff00', fg = 'black', bold = true })
+        hl(0, 'PyClass', { bg = '#00aa00', fg = 'black', bold = true })
         hl(0, 'PyReturn', { bg = '#0000ff', bold = true })
         hl(0, 'PyYield', { bg = '#fdda0d', fg = 'black', bold = true })
         hl(0, 'PyRaise', { bg = '#ff0000', bold = true })
