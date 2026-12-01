@@ -46,8 +46,6 @@ require('lazy').setup({
 
   require 'plugins/mini',
 
-  require 'plugins.neo-tree',
-
   require 'plugins/sneak',
 
   require 'plugins/snacks', -- QoL improvements
