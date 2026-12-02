@@ -28,8 +28,6 @@ require('lazy').setup({
 
   require 'plugins/cmp', -- Code Completion tool
 
-  require 'plugins/codewindow', -- Minimap
-
   require 'plugins/commentary', -- Comments
 
   require 'plugins/conform',
