@@ -64,8 +64,6 @@ require('lazy').setup({
 
   require 'plugins/trouble', -- LSP Display (not the actual LSP)
 
-  require 'plugins/typescript-tools',
-
   require 'plugins/which-key', -- Keyboard Shortcut Helper
 
   -- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the
