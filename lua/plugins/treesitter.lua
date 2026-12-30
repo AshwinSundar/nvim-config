@@ -69,7 +69,7 @@ return {
 
         -- STRUCTURAL TAGS: the only background in the file
         hl(0, 'DjangoStructure', { bg = '#2a3a2a', fg = '#9ece6a', bold = true })
-        hl(0, 'DjangoStructureEnd', { fg = '#5f7a45' })
+        hl(0, 'DjangoStructureEnd', { bg = '#2a3a2a', fg = '#9ece6a' })
 
         -- LOGIC TAGS: bold text, no box; closers are a dimmer version of the opener
         hl(0, 'DjangoIf', { fg = '#bb9af7', bold = true })
@@ -78,8 +78,8 @@ return {
         hl(0, 'DjangoForEnd', { fg = '#4a6294' })
 
         -- BACKGROUND TAGS: faded or barely changed
-        hl(0, 'DjangoQuiet', { fg = '#565f89' })
-        hl(0, 'DjangoVar', { italic = true })
+        hl(0, 'DjangoQuiet', { fg = '#aaaaaa' })
+        hl(0, 'DjangoVar', { bg = '#eedd00', italic = true })
         hl(0, '@punctuation.special.htmldjango', { fg = '#565f89' }) -- {% %} {{ }} faded, no bg
       end
 
